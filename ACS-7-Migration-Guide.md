@@ -1,5 +1,3 @@
-# ACS 7 Migration Guide
-
 ### Synopsis
 This page describes guidelines to migrate the code written on top of ACS to support the latest libraries included in 7.0 release.
 
