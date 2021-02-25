@@ -27,7 +27,7 @@ Camel has been upgraded to 3.7.0
 
 * Many of the core components have been moved out of _camel-core_ to individual components. Thus, for each endpoint prefix we need to add its corresponding maven dependency, e.g. "direct:alfresco.default" endpoint needs _camel-direct_.
 
-* Default value of `useBreadcrumb` in camel context has changed to `false` with camel 3. Configuration snippet below:
+* The default value of the `useBreadcrumb` argument in camel context has changed to `false` with Camel 3. It is now explicitly set to `true` in the Alfresco Repository messaging configuration:
 ````
 <camelContext id="alfrescoCamelContext" xmlns="http://camel.apache.org/schema/spring" useBreadcrumb="true">
    <contextScan/>
