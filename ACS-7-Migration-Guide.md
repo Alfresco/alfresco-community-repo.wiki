@@ -31,7 +31,7 @@ Camel has been upgraded to 3.7.0
 ````
 <camelContext id="alfrescoCamelContext" xmlns="http://camel.apache.org/schema/spring" useBreadcrumb="true">
    <contextScan/>
-   <camel:jmxAgent id="agent" mbeanObjectDomainName="Alfresco.Camel" />
+   <jmxAgent id="agent" />
    <template id="camelProducerTemplate" defaultEndpoint="direct:alfresco.default" />
 </camelContext>
 ````
