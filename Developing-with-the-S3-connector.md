@@ -5,7 +5,7 @@ This guide is meant as a quick start to enable a developer to begin working on t
 
 ## Running the project locally
 
-The best way to run the project is to leverage to acs-packaging project. This project contains many tools to aid in development, which this guide will reference.
+The best way to run the project is to leverage the acs-packaging project. This project contains many tools to aid in development, which this guide will reference.
 
 ### Prerequisites
 
