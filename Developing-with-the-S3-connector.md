@@ -45,6 +45,6 @@ alfresco-community-repo -> alfresco-enterprise-repo -> acs-packaging
     3. connector.s3.bucketName
     4. connector.s3.bucketRegion
     5. connector.s3.storeProtocol = s3v2
-9. You need to tell acs-packaging to use the s3-connector
+9. You need to tell acs-packaging to use the s3-connector by exporting the variable AMPS with the needed profile: `export AMPS=-Ps3`
 10. Run the database, and other required services using the command: `envUp`
 11. You are now finally ready to run the project using: `entT` or with debugging: `entTDebug`
